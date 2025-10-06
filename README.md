@@ -1,4 +1,5 @@
-# Product & User Management System
+# ProductUserManagerApp
+
 
 A modern, responsive web application to manage products and users efficiently. This app features real-time data fetching, form validation, and a sleek, animated UI built with CSS variables, gradients, and smooth interactions.
 
