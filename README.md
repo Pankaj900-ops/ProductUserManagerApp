@@ -31,13 +31,6 @@ Ensure your backend API is running and accessible at /api/products/ and /api/use
 
 Interact with the app to manage products and users.
 
-Project Structure
-graphql
-Copy code
-/
-├── index.html       # Main HTML file with embedded CSS and JS
-├── README.md        # Project documentation
-└── (optional files) # Add your backend and other assets as needed
 API Endpoints Expected
 GET /api/products/ - Fetch list of products
 
